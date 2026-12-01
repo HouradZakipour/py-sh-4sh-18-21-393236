@@ -1,1 +1,13 @@
 # py-sh-4sh-18-21-393236
+
+sign up : az while true va if ha baraye in barname estefade kardam va mahdoodiat hayi baraye karbar gozashtam.
+
+menu : az match va case baraye in poroje estefade kardam va mohasebe ghaza ro anjam dadam.
+
+login : az while true va if ha baraye in barname estefade kardam va mahdoodiat hayi baraye karbar gozashtam.
+
+hajm bak : hajm kol bak va meghdar masraf dar 100 kilopetr ro gereftam va masiri ke mitone berer ro giftam behesh.
+
+gym menu : az match va case baraye in poroje estefade kardam va mohasebe ghaza ro anjam dadam.
+
+
