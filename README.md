@@ -10,4 +10,6 @@ hajm bak : hajm kol bak va meghdar masraf dar 100 kilopetr ro gereftam va masiri
 
 gym menu : az match va case baraye in poroje estefade kardam va mohasebe ghaza ro anjam dadam.
 
+botik : az match va case baraye in poroje estefade kardam va anva lebas ha ba rang haro bare kerbar gozashtam. 
+
 
