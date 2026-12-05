@@ -14,4 +14,6 @@ botik : az match va case baraye in poroje estefade kardam va anva lebas ha ba ra
 
 jam footbal : ba estefade az list va random ye ghore keshi footbal dorost kardam.
 
+lebas : be karbar har bar tahib randoi dadm ba estefade az list va random.
+
 
