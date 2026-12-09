@@ -16,4 +16,6 @@ jam footbal : ba estefade az list va random ye ghore keshi footbal dorost kardam
 
 lebas : be karbar har bar tahib randoi dadm ba estefade az list va random.
 
+ghore keshi khanevadegi : ba estefade az list va random ye ghorekeshi neveshtam ke har bar kasi barande shod ye payam random begire.
+
 
