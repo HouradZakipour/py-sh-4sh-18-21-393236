@@ -20,6 +20,6 @@
 
 10 defs : baraye 4 amal asli riazi tabe neveshtam.
 
-11 cafe(mocro script) : az match va case estefade kardam va az do ta "def" mokhtalef braye falrandom va mohasebat estefade hardam.
+11 cafe(micro script) : az match va case estefade kardam va az do ta "def" mokhtalef braye falrandom va mohasebat estefade hardam.
 
 
